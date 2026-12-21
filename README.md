@@ -2,8 +2,8 @@
 
 This repository holds one Nubis Weather service. The service binary is
 [podinfo](https://github.com/stefanprodan/podinfo), imported as a Go module:
-`main.go` runs the podinfo server with radar's own defaults, and `go.mod` pins
-the podinfo release. The default UI message is the repository description.
+`main.go` runs the podinfo server with the service's own defaults, and
+`go.mod` pins the podinfo release.
 
 The image is Alpine with the binary `/usr/local/bin/app` as its entrypoint, and
 runs as the unprivileged user `app` (UID 10001). It serves HTTP on port 9898, with
